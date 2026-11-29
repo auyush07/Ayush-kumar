@@ -1,0 +1,11 @@
+int* runningSum(int* nums, int numsSize, int* returnSize) {
+     *returnSize = numsSize;
+    
+    // Start at index 1 since index 0's running sum is just itself
+    for (int i = 1; i < numsSize; i++) {
+        nums[i] += nums[i - 1];
+    }
+    
+    return nums;
+   
+}
